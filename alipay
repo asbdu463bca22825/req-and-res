@@ -1,0 +1,196 @@
+https://payport.novalnet.de/v2/payment
+========================  Request =============================
+Array
+(
+    [merchant] => Array
+        (
+            [signature] => 7ibc7ob5|tuJEH3gNbeWJfIHah||nbobljbnmdli0poys|doU3HJVoym7MQ44qf7cpn7pc
+            [tariff] => 10003
+        )
+
+    [transaction] => Array
+        (
+            [payment_type] => ALIPAY
+            [test_mode] => 1
+            [amount] => 1300
+            [currency] => EUR
+            [order_no] => 251
+            [system_name] => wordpress-woocommerce
+            [system_version] => 7.0.1-10.8.1-NN12.10.4
+            [system_url] => http://wordpress6-test.projectfpm.che
+            [system_ip] => 192.168.2.5
+            [return_url] => http://wordpress6-test.projectfpm.che/checkout/order-received/251/?key=wc_order_Lo0ZUW1oOpYUw&#038;
+            wc-api=response_novalnet_alipay&#038;nn_return=b3b0f4d666&#038;order-id=251
+        )
+
+    [customer] => Array
+        (
+            [first_name] => madura
+            [last_name] => G
+            [email] => madura_g@novalnetsolutions.com
+            [customer_ip] => 192.168.2.141
+            [customer_no] => 5
+            [billing] => Array
+                (
+                    [street] => 1/100 test 
+                    [city] => berlin
+                    [zip] => 12345
+                    [country_code] => DE
+                    [state] => Berlin
+                )
+
+            [shipping] => Array
+                (
+                    [same_as_billing] => 1
+                )
+
+        )
+
+    [custom] => Array
+        (
+            [lang] => EN
+            [input5] => nn_order_id
+            [inputval5] => 251
+            [input1] => nn_shopnr
+            [inputval1] => 251
+        )
+
+)
+
+========================  Response =============================
+Array
+(
+    [result] => Array
+        (
+            [redirect_url] => https://payport.novalnet.de/online_banking_service/txn_secret/2e3b282585d1355bae8951583f44dd40
+            [status] => SUCCESS
+            [status_code] => 100
+            [status_text] => successful
+        )
+
+    [transaction] => Array
+        (
+            [payment_type] => ALIPAY
+            [status_code] => 100
+            [txn_secret] => 2e3b282585d1355bae8951583f44dd40
+        )
+
+)
+
+===============================================================
+========================  Redirect Response =============================
+Array
+(
+    [order-id] => 251
+    [txn_secret] => 2e3b282585d1355bae8951583f44dd40
+    [status_code] => 100
+    [status] => SUCCESS
+    [payment_type] => ALIPAY
+    [key] => wc_order_Lo0ZUW1oOpYUw
+    [wc-api] => response_novalnet_alipay
+    [checksum] => 2912e4de169b83e2d5b1e0cf960920da92e7eb93637e14407fe399cf1af8d90c
+    [status_text] => successful
+    [tid] => 15415900100609085
+    [nn_return] => b3b0f4d666
+)
+====================== 2026-07-15 14:38
+:41
+ ======================
+===============================================================
+https://payport.novalnet.de/v2/transaction/details
+========================  Request =============================
+Array
+(
+    [transaction] => Array
+        (
+            [tid] => 15415900100609085
+        )
+
+    [custom] => Array
+        (
+            [lang] => EN
+        )
+
+)
+
+========================  Response =============================
+Array
+(
+    [custom] => Array
+        (
+            [input1] => nn_shopnr
+            [input5] => nn_order_id
+            [inputval1] => 251
+            [inputval5] => 251
+            [nn_order_id] => 251
+            [nn_shopnr] => 251
+        )
+
+    [customer] => Array
+        (
+            [billing] => Array
+                (
+                    [city] => berlin
+                    [country_code] => DE
+                    [house_no] => 1/100
+                    [state] => Berlin
+                    [street] => test
+                    [zip] => 12345
+                )
+
+            [customer_ip] => 192.168.2.141
+            [customer_no] => 5
+            [email] => madura_g@novalnetsolutions.com
+            [first_name] => madura
+            [gender] => u
+            [last_name] => G
+            [title] => Ms.------------*
+        )
+
+    [merchant] => Array
+        (
+            [project] => 6120
+            [vendor] => 4
+        )
+
+    [result] => Array
+        (
+            [status] => SUCCESS
+            [status_code] => 100
+            [status_text] => successful
+        )
+
+    [subscription] => Array
+        (
+            [amount] => 1001
+            [currency] => EUR
+            [next_cycle_date] => 2026-08-15 16:38:36
+            [payment_type] => ALIPAY
+            [status] => INACTIVE
+            [subs_id] => 2803800
+            [tid] => 15415900100609085
+        )
+
+    [transaction] => Array
+        (
+            [amount] => 1001
+            [currency] => EUR
+            [date] => 2026-07-15 16:38:36
+            [order_no] => 251
+            [payment_type] => ALIPAY
+            [status] => CONFIRMED
+            [status_code] => 100
+            [test_mode] => 1
+            [tid] => 15415900100609085
+            [txn_secret] => 2e3b282585d1355bae8951583f44dd40
+        )
+
+)
+
+without enable  test mode
+resqest :[test_mode]=0
+respense:[test_mode]=1
+
+
+
+

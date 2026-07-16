@@ -1,0 +1,213 @@
+===============================================================
+https://payport.novalnet.de/v2/payment
+========================  Request =============================
+Array
+(
+    [merchant] => Array
+        (
+            [signature] => 7ibc7ob5|tuJEH3gNbeWJfIHah||nbobljbnmdli0poys|doU3HJVoym7MQ44qf7cpn7pc
+            [tariff] => 10003
+        )
+
+    [transaction] => Array
+        (
+            [payment_type] => PAYPAL
+            [test_mode] => 1
+            [amount] => 1300
+            [currency] => EUR
+            [order_no] => 279
+            [system_name] => wordpress-woocommerce
+            [system_version] => 7.0.1-10.8.1-NN12.10.4
+            [system_url] => http://wordpress6-test.projectfpm.che
+            [system_ip] => 192.168.2.5
+            [return_url] => http://wordpress6-test.projectfpm.che/checkout/order-received/279/?key=wc_order_CCEC1s4bqG4jc&#038;wc-api=response_novalnet_paypal&#038;nn_return=413aacb8a0&#038;order-id=279
+        )
+
+    [customer] => Array
+        (
+            [first_name] => test
+            [last_name] => t
+            [email] => madhu@gmail.com
+            [tel] => 6746666687
+            [customer_ip] => 192.168.2.141
+            [customer_no] => 1
+            [billing] => Array
+                (
+                    [street] => berlin 
+                    [city] => berlin
+                    [zip] => 66862
+                    [country_code] => DE
+                    [state] => Berlin
+                )
+
+            [shipping] => Array
+                (
+                    [same_as_billing] => 1
+                )
+
+        )
+
+    [custom] => Array
+        (
+            [lang] => EN
+            [input5] => nn_order_id
+            [inputval5] => 279
+            [input1] => nn_shopnr
+            [inputval1] => 279
+        )
+
+    [cart_info] => Array
+        (
+            [line_items] => Array
+                (
+                    [0] => Array
+                        (
+                            [name] => Iphone 16 Tempered Glass
+                            [price] => 1000
+                            [quantity] => 1
+                            [description] => best for your phone
+                            [category] => physical
+                        )
+
+                )
+
+            [items_tax_price] => 0
+            [items_shipping_price] => 300
+        )
+
+)
+
+========================  Response =============================
+Array
+(
+    [result] => Array
+        (
+            [redirect_url] => https://payport.novalnet.de/paypal_payport/txn_secret/8ea4837923726fb08316cc82b7ca843c
+            [status] => SUCCESS
+            [status_code] => 100
+            [status_text] => successful
+        )
+
+    [transaction] => Array
+        (
+            [payment_type] => PAYPAL
+            [status_code] => 100
+            [txn_secret] => 8ea4837923726fb08316cc82b7ca843c
+        )
+
+)
+
+===============================================================
+========================  Redirect Response =============================
+Array
+(
+    [status_code] => 100
+    [tid] => 15416000023521418
+    [key] => wc_order_CCEC1s4bqG4jc
+    [nn_return] => 413aacb8a0
+    [wc-api] => response_novalnet_paypal
+    [order-id] => 279
+    [status] => SUCCESS
+    [checksum] => 20769cc30d121eb1a4215b8180ac5534562f06a94416f1c12b8e69dc5fa08ee2
+    [status_text] => successful
+    [payment_type] => PAYPAL
+    [txn_secret] => 8ea4837923726fb08316cc82b7ca843c
+)
+====================== 2026-07-16 06:02
+:33
+ ======================
+===============================================================
+https://payport.novalnet.de/v2/transaction/details
+========================  Request =============================
+Array
+(
+    [transaction] => Array
+        (
+            [tid] => 15416000023521418
+        )
+
+    [custom] => Array
+        (
+            [lang] => EN
+        )
+
+)
+
+========================  Response =============================
+Array
+(
+    [custom] => Array
+        (
+            [input1] => nn_shopnr
+            [input5] => nn_order_id
+            [inputval1] => 279
+            [inputval5] => 279
+            [nn_order_id] => 279
+            [nn_shopnr] => 279
+        )
+
+    [customer] => Array
+        (
+            [billing] => Array
+                (
+                    [city] => berlin
+                    [country_code] => DE
+                    [house_no] => -
+                    [state] => Berlin
+                    [street] => berlin
+                    [zip] => 66862
+                )
+
+            [customer_ip] => 125.21.64.254
+            [customer_no] => 1
+            [email] => madhu@gmail.com
+            [first_name] => test
+            [gender] => u
+            [last_name] => t
+            [tel] => 6746666687
+        )
+
+    [merchant] => Array
+        (
+            [project] => 6120
+            [vendor] => 4
+        )
+
+    [result] => Array
+        (
+            [status] => SUCCESS
+            [status_code] => 100
+            [status_text] => successful
+        )
+
+    [subscription] => Array
+        (
+            [amount] => 1001
+            [currency] => EUR
+            [next_cycle_date] => 2026-08-16 08:02:01
+            [payment_type] => PAYPAL
+            [status] => INACTIVE
+            [subs_id] => 2804282
+            [tid] => 15416000023521418
+        )
+
+    [transaction] => Array
+        (
+            [amount] => 1001
+            [currency] => EUR
+            [date] => 2026-07-16 08:02:01
+            [order_no] => 279
+            [payment_data] => Array
+                (
+                    [paypal_account] => test-buyer@novalnet.de
+                    [paypal_transaction_id] => 254710058W405941K
+                )
+
+            [payment_type] => PAYPAL
+            [status] => CONFIRMED
+            [status_code] => 100
+            [test_mode] => 1
+            [tid] => 15416000023521418
+            [txn_secret] => 8ea4837923726fb08316cc82b7ca843c
+        )
+

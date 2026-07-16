@@ -1,0 +1,136 @@
+===============================================================
+https://payport.novalnet.de/v2/payment
+========================  Request =============================
+Array
+(
+    [merchant] => Array
+        (
+            [signature] => 7ibc7ob5|tuJEH3gNbeWJfIHah||nbobljbnmdli0poys|doU3HJVoym7MQ44qf7cpn7pc
+            [tariff] => 10004
+        )
+
+    [transaction] => Array
+        (
+            [payment_type] => DIRECT_DEBIT_SEPA
+            [test_mode] => 1
+            [amount] => 0
+            [currency] => EUR
+            [order_no] => 243
+            [system_name] => wordpress-woocommerce
+            [system_version] => 7.0.1-10.8.1-NN12.10.4
+            [system_url] => http://wordpress6-test.projectfpm.che
+            [system_ip] => 192.168.2.5
+            [payment_data] => Array-----------------(*)
+                (
+                    [account_holder] => madura G
+                    [iban] => DE24 3002 0900 2411 7619 56
+                )
+
+            [due_date] => 2026-07-18
+        )
+
+    [customer] => Array
+        (
+            [first_name] => madura
+            [last_name] => G
+            [email] => madura_g@novalnetsolutions.com
+            [customer_ip] => 192.168.2.141
+            [customer_no] => 5
+            [billing] => Array
+                (
+                    [street] => 1/100 test 
+                    [city] => berlin
+                    [zip] => 12345
+                    [country_code] => DE
+                    [state] => Berlin
+                )
+
+            [shipping] => Array
+                (
+                    [same_as_billing] => 1
+                )
+
+        )
+
+    [custom] => Array
+        (
+            [lang] => EN
+            [input5] => nn_order_id
+            [inputval5] => 243
+            [input4] => zero_txn_order_amount -------------*
+            [inputval4] => 1300----------------------*
+        )
+
+)
+
+========================  Response =============================
+Array
+(
+    [custom] => Array
+        (
+            [input4] => zero_txn_order_amount
+            [input5] => nn_order_id
+            [inputval4] => 1300----------*
+            [inputval5] => 243
+            [nn_order_id] => 243
+            [zero_txn_order_amount] => 1300------------*
+        )
+
+    [customer] => Array
+        (
+            [billing] => Array
+                (
+                    [city] => berlin
+                    [company] => NN
+                    [country_code] => DE
+                    [house_no] => 1/100
+                    [state] => Berlin
+                    [street] => test
+                    [zip] => 12345
+                )
+
+            [birth_date] => 1972-06-19
+            [customer_ip] => 192.168.2.141
+            [customer_no] => 5
+            [email] => madura_g@novalnetsolutions.com
+            [first_name] => madura
+            [gender] => u
+            [last_name] => G
+            [title] => Ms.
+        )
+
+    [result] => Array
+        (
+            [status] => SUCCESS
+            [status_code] => 100
+            [status_text] => successful
+        )
+
+    [transaction] => Array
+        (
+            [amount] => 0
+            [currency] => EUR
+            [date] => 2026-07-15 16:03:23
+            [debit_reason_1] => TID 15415900098217855
+            [debit_reason_2] => developer.novalnet.de
+            [order_no] => 243
+            [payment_data] => Array
+                (
+                    [account_holder] => madura G
+                    [iban] => DE2XXXXXXXXXXXXXX956
+                    [token] => R2cB22w22w00a02c-R22w22w22wNJV-V14oDN10k04eB18sBDV04eN18sT12m10k
+                )
+
+            [payment_type] => DIRECT_DEBIT_SEPA
+            [status] => CONFIRMED
+            [status_code] => 100
+            [test_mode] => 1
+            [tid] => 15415900098217855
+        )
+
+)
+
+
+
+
+

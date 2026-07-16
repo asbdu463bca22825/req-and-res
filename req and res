@@ -1,0 +1,84 @@
+invoice payment request:
+  1.[merchant] => Array------------------> signature,tariff
+  2.[transaction] => Array---------------> payment type, test mode,  amount,  currency,  order num,   system_name,  system_ip,  system_url , system_version,due_date
+  3.[customer] => Array------------------> first_name, last_name ,  email , customer_ip , customer_no,  billing, street,  city ,  zip,country_code , state
+        [shipping] => Array-------------->  same as billing
+  4.[custom] => Array ------------------->  lang, input ,inputval5
+  
+invoice payment response:
+  1. [custom] => Array-------------------->input5, inputval5 ,nn_order_id
+  2. [customer] => Array------------------>
+  3. [result] => Array-------------------->
+  4. [transaction] => Array--------------->
+  
+prepayment payment request:
+  1.  1.[merchant] => Array
+  2.[transaction] => Array
+  3.[customer] => Array
+        [shipping] => Array
+  4.[custom] => Array
+  
+prepayment payment response:
+  1. [custom] => Array
+  2. [customer] => Array
+  3. [result] => Array
+  4. [transaction] => Array
+      
+Direct debit sepa request:
+  1.[merchant] => Array 
+  2.[transaction] => Array 
+             [payment_data]---------->(account_holder,iban) due_date   
+  3.[customer] => Array
+        [shipping] => Array
+  4.[custom] => Array----------------->lang,input5,inputval5,input4,inputval4
+       
+Direct debit sepa response:
+  1. [custom] => Array
+  2. [customer] => Array
+  3. [result] => Array
+  4. [transaction] => Array
+ 
+credit card request:
+   1.[merchant] => Array 
+   2.[transaction] => Array
+                [payment_data]--------->(pan_hash,unique_id)(enforce_3D,return_url) 
+   3.[customer] => Array 
+        [shipping] => Array
+   4.[custom] => Array  --------------->lang,input5,inputval5,input1,inputval1,input4,inputval4     
+   
+credit card response:
+  1. [custom] => Array
+  2. [customer] => Array  
+  3. [merchant] => Array
+  4. [result] => Array
+  5. [transaction] => Array
+  
+  
+  
+1.signature:  
+           Verify that the request really comes from an authorized merchant. 
+            HASH(merchant_id + amount + order_id + secret_key)
+
+2.tariff:
+          Identifier for the selected pricing plan, subscription, or billing package.
+
+3.system_name
+        Name of the application, server, or system
+ 
+4.system_ip
+        IP address of the system/server=192.168.2.5
+
+5.system_url
+       Specifies the endpoint or web address where the system is accessible
+       
+6.system_version
+      Current version of the software/system =7.0.1-10.8.1-NN12.10.4      
+
+7.customer_ip
+
+
+8.customer_no  
+  A unique customer identifier (customer number/ID).
+
+9.inputval1 
+Usually used to pass the merchant's shop number or store ID so it can be retrieved later after payment. 

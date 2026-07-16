@@ -1,0 +1,286 @@
+	
+amount-------------->	2300
+city --------------->	berlin
+country_code ------->	DE
+currency ----------->	EUR
+current_remote_ip -->	51.77.86.61
+customer_no -------->	2
+email--------------->	test@novalnet.de
+firstname ---------->	madura
+gender ------------->	u
+house_no ----------->	1/100
+input5 ------------->	nn_order_id	
+inputval5 ---------->	163
+invoice_ref -------->	BNR-6120-163
+invoice_type ------->	PREPAYMENT
+lang --------------->	EN
+lastname ----------->	G
+mandate_present----->	0
+nn_api_version------>	2.0.0
+order_no ----------->	163
+payment_id---------->	27
+product_id---------->	6120
+remote_ip----------->	125.21.64.254
+search_in_street --->	1
+ship_add_sab-------->	1=====*	
+state--------------->	Berlin
+street-------------->	test
+system_ip----------->	192.168.122.10
+system_name--------->	wordpress-woocommerce
+system_url---------->	http://woocommercev12.novaldemo.com
+system_version	---->   7.0-10.6.1-8.5.0-NN12.10.4
+ta_date	------------>   2026-07-14
+ta_time	------------>  15:32:34
+tariff_id----------->	10003	
+test_mode----------->	1
+tid----------------->	15415800052805688
+vendor_authcode	---->   JyEtHUjjbHNJwVztW6JrafIMHQvici
+vendor_id----------->	4
+zip----------------->	25458
+
+
+
+RESPONSE:--
+{
+   "custom":{
+      "input5":"nn_order_id",
+      "inputval5":"163",
+      "nn_order_id":"163"
+   },
+   "customer":{
+      "billing":{
+         "city":"berlin",
+         "company":"TEST COMPANY ACCEPTED",
+         "country_code":"DE",
+         "house_no":"1/100",
+         "state":"Berlin",
+         "street":"test",
+         "zip":"25458"
+      },
+      "birth_date":"1960-09-06",
+      "customer_ip":"125.21.64.254",
+      "customer_no":"2",
+      "email":"test@novalnet.de",
+      "first_name":"madura",
+      "gender":"u",
+      "last_name":"G"
+   },
+   "result":{
+      "status":"SUCCESS",
+      "status_code":100,
+      "status_text":"successful"
+   },
+   "subscription":{
+      "amount":1001,
+      "currency":"EUR",
+      "next_cycle_date":"2026-08-14 15:32:34",
+      "payment_type":"PREPAYMENT",
+      "status":"ACTIVE",
+      "subs_id":2802899,
+      "tid":15415800052805688
+   },
+   "transaction":{
+      "amount":1001,
+      "bank_details":{
+         "account_holder":"Novalnet AG",
+         "bank_name":"Raiffeisenlandesbank OÖ Zndl Süddeutschland",
+         "bank_place":"Passau",
+         "bic":"RZOODE77050",
+         "iban":"DE13740201500003119724",
+         "qr_image":"https://nnt.ag/epcqr/15415800052805688.png"
+      },
+      "currency":"EUR",
+      "date":"2026-07-14 15:32:34",
+      "due_date":"2026-07-28",
+      "invoice_ref":"BNR-6120-163",
+      "order_no":"163",
+      "payment_type":"PREPAYMENT",
+      "status":"PENDING",
+      "status_code":100,
+      "test_mode":1,
+      "tid":15415800052805688
+   }
+}
+
+
+===============================================================
+https://payport.novalnet.de/v2/payment
+========================  Request =============================
+Array
+(
+    [merchant] => Array
+        (
+            [signature] => 7ibc7ob5|tuJEH3gNbeWJfIHah||nbobljbnmdli0poys|doU3HJVoym7MQ44qf7cpn7pc
+            [tariff] => 10004
+        )
+
+    [transaction] => Array
+        (
+            [payment_type] => PREPAYMENT
+            [test_mode] => 1
+            [amount] => 1300
+            [currency] => EUR
+            [order_no] => 241
+            [system_name] => wordpress-woocommerce
+            [system_version] => 7.0.1-10.8.1-NN12.10.4
+            [system_url] => http://wordpress6-test.projectfpm.che
+            [system_ip] => 192.168.2.5
+            [due_date] => 2026-07-22
+        )
+
+    [customer] => Array
+        (
+            [first_name] => madura
+            [last_name] => G
+            [email] => madura_g@novalnetsolutions.com
+            [customer_ip] => 192.168.2.141
+            [customer_no] => 5
+            [billing] => Array
+                (
+                    [street] => 1/100 test 
+                    [city] => berlin
+                    [zip] => 12345
+                    [country_code] => DE
+                    [state] => Berlin
+                )
+
+            [shipping] => Array
+                (
+                    [same_as_billing] => 1
+                )
+
+        )
+
+    [custom] => Array
+        (
+            [lang] => EN
+            [input5] => nn_order_id
+            [inputval5] => 241
+        )
+
+)
+
+========================  Response =============================
+Array
+(
+    [custom] => Array
+        (
+            [input5] => nn_order_id
+            [inputval5] => 241
+            [nn_order_id] => 241
+        )
+
+    [customer] => Array
+        (
+            [billing] => Array
+                (
+                    [city] => berlin
+                    [company] => NN
+                    [country_code] => DE
+                    [house_no] => 1/100
+                    [state] => Berlin
+                    [street] => test
+                    [zip] => 12345
+                )
+
+            [birth_date] => 1972-06-19
+            [customer_ip] => 192.168.2.141
+            [customer_no] => 5
+            [email] => madura_g@novalnetsolutions.com
+            [first_name] => madura
+            [gender] => u
+            [last_name] => G
+            [title] => Ms.
+        )
+
+    [result] => Array
+        (
+            [status] => SUCCESS
+            [status_code] => 100
+            [status_text] => successful
+        )
+
+    [transaction] => Array
+        (
+            [amount] => 1300
+            [bank_details] => Array
+                (
+                    [account_holder] => Novalnet AG
+                    [bank_name] => Raiffeisenlandesbank OÃ– Zndl SÃ¼ddeutschland
+                    [bank_place] => Passau
+                    [bic] => RZOODE77050
+                    [iban] => DE13740201500003119724
+                    [qr_image] => https://nnt.ag/epcqr/15415900096826342.png
+                )
+
+            [currency] => EUR
+            [date] => 2026-07-15 15:43:40
+            [due_date] => 2026-07-22
+            [invoice_ref] => BNR-6120-241
+            [order_no] => 241
+            [payment_type] => PREPAYMENT
+            [status] => PENDING
+            [status_code] => 100
+            [test_mode] => 1
+            [tid] => 15415900096826342
+        )
+
+)
+
+===============================================================
+
+Not enable test mode 
+request= [test_mode] => 0
+response=[test_mode] => 1
+
+
+enable test mode
+request = [test_mode] => 1
+response= [test_mode] => 1
+
+mention with due_date
+request= [due_date] => 2026-07-28
+response= [due_date] => 2026-07-28
+ 
+without mention due date 
+reqest = -
+response=  [due_date] => 2026-07-30       
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
